@@ -4,7 +4,7 @@
   Replace the current README.md in the repository root with this file.
 --><div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Devaraja&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36" alt="Devaraja profile banner" width="100%" />  <h2>Computer Science Student | Machine Learning Intern | Developer</h2>  <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+AI%2FML+and+full-stack+applications;Exploring+cloud%2C+DevOps+and+automation;Interested+in+RAG%2C+AI+agents+and+Blockchain;Learning+by+building+real-world+projects" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+AI+agents%2C+RAG+and+ML+applications;Developing+computer+vision+and+fraud+detection+systems;Exploring+cloud%2C+DevOps+and+workflow+automation;Building+full-stack+solutions+with+React+and+FastAPI" alt="Typing introduction" />
   </p>  <p>
     <a href="https://github.com/devaraja427"><img src="https://img.shields.io/badge/GitHub-devaraja427-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
     <img src="https://img.shields.io/badge/Focus-AI%20%7C%20ML%20%7C%20Full%20Stack-0A7EA4?style=for-the-badge" alt="Focus areas" />
@@ -13,9 +13,11 @@
 </div>👋 About Me
 Hello! I'm Devaraja, a Computer Science student at Presidency University and a Machine Learning Intern at Unified Mentor Private Limited.
 
-I enjoy building practical software projects and exploring how AI can solve real-world problems. My interests include machine learning, computer vision, generative AI, RAG applications, full-stack development, cloud computing, DevOps and blockchain technology.
+I enjoy building practical software projects and applying AI to real-world problems. My focus areas include machine learning, explainable AI, computer vision, generative AI, retrieval-augmented generation (RAG), AI-assisted development, full-stack engineering, cloud deployment, DevOps automation and blockchain technology.
 - 🔭 Working on practical AI/ML, computer vision and full-stack projects.
-- 🌱 Learning more about RAG systems, AI agents, cloud deployment and DevOps automation.
+- 🧠 Building knowledge in LLM applications, RAG pipelines, AI agents, model evaluation and explainable AI.
+- 🛠️ Using AI-assisted development tools to prototype, debug, document and improve software projects.
+- ☁️ Exploring cloud-native deployment, CI/CD, infrastructure as code and workflow automation.
 - 💻 Interested in turning ideas into useful applications with clean APIs and dashboards.
 - 🤝 Open to learning, collaboration, hackathons and open-source contributions.
 🧰 Skills & Technology Stack
@@ -44,6 +46,25 @@ Programming Languages
   <img src="https://img.shields.io/badge/Ollama-Local%20LLMs-111827?style=for-the-badge" alt="Ollama" />
   <img src="https://img.shields.io/badge/Qwen-LLMs-2563EB?style=for-the-badge" alt="Qwen" />
 </p>Areas: predictive modeling, fraud detection, customer risk scoring, computer vision, object detection, OCR workflows, retrieval-augmented generation (RAG) and AI-powered applications.
+Advanced & Applied Engineering Skills
+<p>
+  <img src="https://img.shields.io/badge/Feature%20Engineering-Model%20Pipelines-6A5ACD?style=flat-square" alt="Feature engineering" />
+  <img src="https://img.shields.io/badge/Model%20Evaluation-Validation%20%26%20Metrics-2563EB?style=flat-square" alt="Model evaluation" />
+  <img src="https://img.shields.io/badge/Explainable%20AI-SHAP-8A2BE2?style=flat-square" alt="Explainable AI" />
+  <img src="https://img.shields.io/badge/LLM%20Applications-Prompt%20Engineering-0F766E?style=flat-square" alt="Prompt engineering" />
+  <img src="https://img.shields.io/badge/RAG-Chunking%20%7C%20Embeddings%20%7C%20Retrieval-1C3C3C?style=flat-square" alt="RAG engineering" />
+  <img src="https://img.shields.io/badge/AI%20Agents-Tool%20Workflows-7C3AED?style=flat-square" alt="AI agent workflows" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-Detection%20%26%20Counting-0F766E?style=flat-square" alt="Computer vision" />
+  <img src="https://img.shields.io/badge/OCR-Image%20Preprocessing%20%26%20Recognition-256D85?style=flat-square" alt="OCR workflows" />
+  <img src="https://img.shields.io/badge/API%20Integration-React%20%2B%20FastAPI-009688?style=flat-square" alt="API integration" />
+  <img src="https://img.shields.io/badge/Cloud%20Deployment-S3%20%2F%20EC2-FF9900?style=flat-square" alt="Cloud deployment" />
+</p>- Machine Learning Engineering: data preparation, feature engineering, model training, evaluation, prediction APIs and risk scoring.
+- Explainable AI: model interpretation and feature-impact analysis with SHAP.
+- LLM & RAG Engineering: document ingestion, text chunking, embeddings, vector search, retrieval pipelines, prompt design and local LLM integration.
+- AI Agent Workflows: agent-assisted coding, tool-oriented workflows and multi-step task automation (currently expanding practical experience).
+- Computer Vision: image preprocessing, object detection, counting, OCR workflows and handling challenging image conditions.
+- Full-Stack AI Integration: connecting React dashboards to FastAPI services, model inference endpoints and databases.
+- Cloud & DevOps: containerized development, deployment workflows, CI/CD concepts and infrastructure automation (learning and project practice).
 Databases & Data Storage
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase" alt="PostgreSQL, MongoDB and Supabase" />
@@ -61,12 +82,26 @@ Databases & Data Storage
   <img src="https://img.shields.io/badge/Blockchain-Development-121D33?style=for-the-badge" alt="Blockchain development" />
   <img src="https://img.shields.io/badge/Hardhat-Ethereum%20Development-FFF100?style=for-the-badge&logo=ethereum&logoColor=black" alt="Hardhat" />
   <img src="https://img.shields.io/badge/AlgoBharat-Blockchain%20Track-2D6CDF?style=for-the-badge" alt="AlgoBharat" />
-</p>Developer Tools
+</p>AI Tools & Development Assistants
+<p>
+  <img src="https://img.shields.io/badge/ChatGPT-AI%20Assistant-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Claude-AI%20Assistant-D97757?style=for-the-badge" alt="Claude" />
+  <img src="https://img.shields.io/badge/Google%20Colab-Model%20Experiments-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/Kaggle-ML%20Notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  <br />
+  <img src="https://img.shields.io/badge/Antigravity-AI%20IDE-5B6CFF?style=flat-square" alt="Antigravity IDE" />
+  <img src="https://img.shields.io/badge/Qoder-AI%20Coding%20IDE-6D5CE8?style=flat-square" alt="Qoder" />
+  <img src="https://img.shields.io/badge/OpenHands-AI%20Software%20Agent-111827?style=flat-square" alt="OpenHands" />
+  <img src="https://img.shields.io/badge/v0-UI%20Prototyping-000000?style=flat-square&logo=vercel&logoColor=white" alt="v0" />
+  <img src="https://img.shields.io/badge/Codex-AI%20Coding-412991?style=flat-square" alt="Codex" />
+  <img src="https://img.shields.io/badge/n8n-Workflow%20Automation-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+</p>AI-assisted workflow: brainstorming and prompt design, code generation and refactoring, debugging, documentation, UI prototyping, RAG experimentation and workflow automation.
+Developer Tools
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,postman,figma" alt="VS Code, Postman and Figma" />
   <img src="https://img.shields.io/badge/Google%20Colab-Development-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab" />
   <img src="https://img.shields.io/badge/Kaggle-Notebooks-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" />
-</p>Note: The stack above includes technologies used in projects as well as tools currently being explored. It is not intended to imply expert-level proficiency in every item.
+</p>Note: This profile distinguishes technologies applied in projects from tools and advanced topics I am actively learning or exploring. I aim to keep improving through implementation, testing and real-world projects.
 
 🚀 Featured Project Work
 Project	What it does	Technologies / Areas
@@ -74,7 +109,7 @@ AI Financial Fraud Detection	Machine-learning workflow to identify potentially f
 BankGuard AI – Customer Churn & Risk Scoring	Predicts customer churn and supports risk analysis through explainable model outputs and a monitoring dashboard.	Python, XGBoost, SHAP, FastAPI, React, PostgreSQL
 AI Insect Counting & Pest Monitoring	Computer-vision project for detecting and counting insects in crop-monitoring images.	Python, YOLO, Computer Vision, FastAPI, React
 Shop V Machining – OCR Inspection	Explores OCR-based detection of punched letters and numbers on machined metal surfaces.	Computer Vision, OCR, Image Processing
-RAG AI Assistant	Retrieves relevant information from a knowledge base and uses a language model to generate grounded responses.	Python, LangChain, ChromaDB, Ollama, Qwen
+RAG AI Assistant	Retrieves relevant information from a knowledge base and uses a language model to generate grounded responses.	Python, LangChain, ChromaDB, Ollama, Qwen, embeddings, vector retrieval
 These entries describe project work and development areas; check the individual project repositories for the latest implementation status and exact features.
 🏅 Certifications & Achievements
 - Microsoft Azure Fundamentals – Azure fundamentals learning/certification.
@@ -85,7 +120,7 @@ These entries describe project work and development areas; check the individual 
 💼 Experience
 Machine Learning Intern — Unified Mentor Private Limited
 
-Working on machine-learning concepts and practical project development as part of my internship journey.
+Working on machine-learning concepts and practical project development as part of my internship journey, with an emphasis on building and understanding end-to-end ML workflows.
 📊 GitHub Statistics
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=devaraja427&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />

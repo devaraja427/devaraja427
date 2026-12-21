@@ -3,12 +3,20 @@
   Repository: https://github.com/devaraja427/devaraja427
   Replace the current README.md in the repository root with this file.
 --><div align="center">
+  <img src="assets/profile.webp" alt="Devaraja profile photo" width="190" style="border-radius: 50%; border: 4px solid #36BCF7;" />
+  <br />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Devaraja&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36" alt="Devaraja profile banner" width="100%" />  <h2>Computer Science Student | Machine Learning Intern | Developer</h2>  <p>
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+AI+agents%2C+RAG+and+ML+applications;Developing+computer+vision+and+fraud+detection+systems;Exploring+cloud%2C+DevOps+and+workflow+automation;Building+full-stack+solutions+with+React+and+FastAPI" alt="Typing introduction" />
   </p>  <p>
     <a href="https://github.com/devaraja427"><img src="https://img.shields.io/badge/GitHub-devaraja427-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
     <img src="https://img.shields.io/badge/Focus-AI%20%7C%20ML%20%7C%20Full%20Stack-0A7EA4?style=for-the-badge" alt="Focus areas" />
     <img src="https://img.shields.io/badge/Status-Always%20Learning-success?style=for-the-badge" alt="Always learning" />
+    <img src="https://komarev.com/ghpvc/?username=devaraja427&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/AI%20Engineering-Active-00D9FF?style=flat-square&logo=openai&logoColor=white" alt="AI engineering" />
+    <img src="https://img.shields.io/badge/Machine%20Learning-Building-8B5CF6?style=flat-square" alt="Machine learning" />
+    <img src="https://img.shields.io/badge/Open%20Source-Collaboration-22C55E?style=flat-square&logo=github&logoColor=white" alt="Open source" />
   </p>
 </div>👋 About Me
 Hello! I'm Devaraja, a Computer Science student at Presidency University and a Machine Learning Intern at Unified Mentor Private Limited.
@@ -121,16 +129,41 @@ These entries describe project work and development areas; check the individual 
 Machine Learning Intern — Unified Mentor Private Limited
 
 Working on machine-learning concepts and practical project development as part of my internship journey, with an emphasis on building and understanding end-to-end ML workflows.
-📊 GitHub Statistics
+⚡ Live Developer Dashboard
+Dynamic cards below read public GitHub profile activity when GitHub or the image service refreshes them. They are live-data snapshots, not a real-time desktop screen stream.
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=devaraja427&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devaraja427&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+  <a href="https://github.com/devaraja427">
+    <img src="https://github-readme-stats.vercel.app/api?username=devaraja427&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github&custom_title=Devaraja's%20GitHub%20Overview" height="175" alt="GitHub overview statistics" />
+  </a>
+  <a href="https://github.com/devaraja427?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devaraja427&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&custom_title=Most%20Used%20Languages" height="175" alt="Most used programming languages" />
+  </a>
   <br />
-  <img src="https://streak-stats.demolab.com?user=devaraja427&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=devaraja427&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub contribution streak" />
+</div>📈 Recent GitHub Activity
+<div align="center">
+  <a href="https://github.com/devaraja427">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=devaraja427&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity%20(last%2031%20days)" width="100%" alt="GitHub activity graph for the last 31 days" />
+  </a>
+</div>🏆 GitHub Achievements
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=devaraja427&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub profile trophies" />
+</div>🐍 Animated Contribution Snake
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devaraja427/devaraja427/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devaraja427/devaraja427/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/devaraja427/devaraja427/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake moving across my GitHub contribution graph" />
+  </picture>
+  <br />
+  <img src="https://raw.githubusercontent.com/devaraja427/devaraja427/output/github-contribution-grid-snake.gif" width="100%" alt="Animated GIF of my GitHub contribution graph" />
 </div>📫 Connect With Me
 - GitHub: github.com/devaraja427
 Add your LinkedIn, portfolio website and professional email here when you are ready to publish them.
 <div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=Think+%E2%80%A2+Build+%E2%80%A2+Automate;Turning+ideas+into+AI-powered+products;Learning+something+new+every+day" alt="Animated developer motto" />
+  <br />
   <i>“Build, learn, experiment, and improve — one project at a time.”</i>
   <br /><br />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" alt="Footer banner" width="100%" />
